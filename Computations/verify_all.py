@@ -30,6 +30,7 @@ jobs = [
 ]
 commands = [(name, [sys.executable, str(ROOT/path)]) for name,path in jobs]
 additional = [
+    ('A375522 independent BigInt certificate', ['node', str(ROOT/'A375522/verify_a375522.mjs')]),
     ('A086551 complete minimality check', [sys.executable, str(ROOT/'A086551/verify_a086551.py'), '--exhaustive']),
     ('A386538 radius seven', [sys.executable, str(ROOT/'A386538/radius7/verify_a386538.py')]),
     ('A386538 radius twelve', [sys.executable, str(ROOT/'A386538/radius12/verify.py')]),
