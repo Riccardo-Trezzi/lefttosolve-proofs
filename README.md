@@ -6,7 +6,10 @@ Research by Riccardo Trezzi with OpenAI Codex. This repository records the mathe
 
 ## Verified release of 28 November 2026
 
-[GitHub Actions run 46195019887](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46195019887) passed both jobs on [source revision b2cd9e3](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/commit/b2cd9e3354193176ea1a22b39f5df1e3bd0dc52d). All 36 Lean proof files compiled, including the six catalogue targets and the two geometric counterexamples in chain form. The [Lean report](Evidence/lean.json) records the SHA256 digest for every proof file, the compiler version and the axiom dependencies of each audited declaration. All 20 [computational checks](Evidence/computations-ci.json) passed. Several checks independently reproduce the same result. The tables below give the precise scope for each mathematical claim.
+[GitHub Actions run 46198233158](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46198233158) passed both jobs on [source revision 3415ee2](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/commit/3415ee2d7ebdf983e3644b15d499bef71249be6d). All 37 Lean proof files compiled, including the complete refutation of the prime greedy sum conjecture A375522, the six catalogue targets and both geometric counterexamples in chain form. The [Lean report](Evidence/lean.json) records the SHA256 digest for every proof file, the compiler version and the axiom dependencies of each audited declaration. All 21 [computational checks](Evidence/computations-ci.json) passed.
+
+The new A375522 formalization strengthens verification of a counterexample already in the archive. The count of distinct settled claims is 17, comprising five proved statements and twelve refuted conjectures, including results with known predecessors. Finite or conditional progress on A069923 and Erdős 366 is recorded separately. [Named results and exact scope](Notes/Results.md).
+
 
 ## Lean targets
 
