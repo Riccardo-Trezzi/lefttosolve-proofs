@@ -1,0 +1,34 @@
+{
+  "number": 229140,
+  "data": "0,0,1,0,1,2,0,1,2,0,1,3,2,0,1,2,4,3,0,1,2,4,3,0,1,4,2,3,5,0,1,2,6,3,5,4,0,1,2,5,3,4,7,0,1,2,5,3,7,4,6,0,1,2,8,3,6,4,0,1,5,2,7,3,6,4,9,8,0,1,2,3,6,9,4,7,5,0,1,2,9,3,8,4,7,5,0",
+  "name": "Smallest k such that k^2 + l^2 = n-th number expressible as sum of two squares (A001481).",
+  "comment": [
+    "Conjecture: the values between two zeros are always distinct from each other."
+  ],
+  "link": [
+    "Zhuorui He, <a href=\"/A229140/b229140.txt\">Table of n, a(n) for n = 1..10000</a>"
+  ],
+  "formula": [
+    "a(n) = 0 if A001481(n) is square.",
+    "From _Zhuorui He_, Jul 08 2025 and Sep 20 2025: (Start)",
+    "a(n) = sqrt(A001481(n)-A385236(n)^2).",
+    "a(n) = A328803(n) - A385236(n).",
+    "a(n) = A064875(A001481(n)). (End)"
+  ],
+  "example": [
+    "The 6th number expressible as sum of two squares A001481(6) = 8 = 2^2 + 2^2, so a(6)=2."
+  ],
+  "program": [
+    "(PARI) for(n=0, 300, my(s=sqrtint(n)); forstep(i=s, 0, -1, if(issquare(n-i*i), print1(sqrtint(n-i*i), \", \"); break))); \\\\ shift corrected by _Michel Marcus_, Jul 08 2025"
+  ],
+  "xref": [
+    "Cf. A001481, A064875, A385236 (largest k), A385237, A328803, A283303, A283304."
+  ],
+  "keyword": "nonn",
+  "offset": "1,6",
+  "author": "_Ralf Stephan_, Sep 15 2013",
+  "references": 6,
+  "revision": 39,
+  "time": "2025-09-24T05:41:09+02:00",
+  "created": "2013-09-19T18:02:01+02:00"
+}

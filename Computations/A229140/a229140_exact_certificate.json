@@ -1,0 +1,122 @@
+{
+  "status": "verified",
+  "source": "https://oeis.org/A229140",
+  "lefttosolve": "https://lefttosolve.com/p/oeis-a229140",
+  "endpoints": [
+    {
+      "index": 216,
+      "value": 625,
+      "leastCoordinate": 0
+    },
+    {
+      "index": 233,
+      "value": 676,
+      "leastCoordinate": 0
+    }
+  ],
+  "witnesses": [
+    {
+      "index": 218,
+      "value": 628,
+      "leastCoordinate": 12
+    },
+    {
+      "index": 231,
+      "value": 673,
+      "leastCoordinate": 12
+    }
+  ],
+  "interval": [
+    {
+      "index": 216,
+      "value": 625,
+      "leastCoordinate": 0
+    },
+    {
+      "index": 217,
+      "value": 626,
+      "leastCoordinate": 1
+    },
+    {
+      "index": 218,
+      "value": 628,
+      "leastCoordinate": 12
+    },
+    {
+      "index": 219,
+      "value": 629,
+      "leastCoordinate": 2
+    },
+    {
+      "index": 220,
+      "value": 634,
+      "leastCoordinate": 3
+    },
+    {
+      "index": 221,
+      "value": 637,
+      "leastCoordinate": 14
+    },
+    {
+      "index": 222,
+      "value": 640,
+      "leastCoordinate": 8
+    },
+    {
+      "index": 223,
+      "value": 641,
+      "leastCoordinate": 4
+    },
+    {
+      "index": 224,
+      "value": 648,
+      "leastCoordinate": 18
+    },
+    {
+      "index": 225,
+      "value": 650,
+      "leastCoordinate": 5
+    },
+    {
+      "index": 226,
+      "value": 653,
+      "leastCoordinate": 13
+    },
+    {
+      "index": 227,
+      "value": 656,
+      "leastCoordinate": 16
+    },
+    {
+      "index": 228,
+      "value": 657,
+      "leastCoordinate": 9
+    },
+    {
+      "index": 229,
+      "value": 661,
+      "leastCoordinate": 6
+    },
+    {
+      "index": 230,
+      "value": 666,
+      "leastCoordinate": 15
+    },
+    {
+      "index": 231,
+      "value": 673,
+      "leastCoordinate": 12
+    },
+    {
+      "index": 232,
+      "value": 674,
+      "leastCoordinate": 7
+    },
+    {
+      "index": 233,
+      "value": 676,
+      "leastCoordinate": 0
+    }
+  ],
+  "note": "Known externally, rediscovered by computation here. This is not a novelty claim."
+}

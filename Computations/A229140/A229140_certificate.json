@@ -1,0 +1,411 @@
+{
+  "verified": true,
+  "method": "Exhaustive integer enumeration of both coordinates and all represented sums through 676",
+  "conjecture": "The least coordinates between consecutive zero terms of A229140 are pairwise distinct",
+  "left_zero": {
+    "index": 216,
+    "sum": 625,
+    "least_coordinate": 0,
+    "representations": [
+      [
+        0,
+        25
+      ],
+      [
+        7,
+        24
+      ],
+      [
+        15,
+        20
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        24,
+        7
+      ],
+      [
+        25,
+        0
+      ]
+    ]
+  },
+  "first_witness": {
+    "index": 218,
+    "sum": 628,
+    "least_coordinate": 12,
+    "representations": [
+      [
+        12,
+        22
+      ],
+      [
+        22,
+        12
+      ]
+    ]
+  },
+  "second_witness": {
+    "index": 231,
+    "sum": 673,
+    "least_coordinate": 12,
+    "representations": [
+      [
+        12,
+        23
+      ],
+      [
+        23,
+        12
+      ]
+    ]
+  },
+  "right_zero": {
+    "index": 233,
+    "sum": 676,
+    "least_coordinate": 0,
+    "representations": [
+      [
+        0,
+        26
+      ],
+      [
+        10,
+        24
+      ],
+      [
+        24,
+        10
+      ],
+      [
+        26,
+        0
+      ]
+    ]
+  },
+  "full_block": [
+    {
+      "index": 216,
+      "sum": 625,
+      "least_coordinate": 0,
+      "representations": [
+        [
+          0,
+          25
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          25,
+          0
+        ]
+      ]
+    },
+    {
+      "index": 217,
+      "sum": 626,
+      "least_coordinate": 1,
+      "representations": [
+        [
+          1,
+          25
+        ],
+        [
+          25,
+          1
+        ]
+      ]
+    },
+    {
+      "index": 218,
+      "sum": 628,
+      "least_coordinate": 12,
+      "representations": [
+        [
+          12,
+          22
+        ],
+        [
+          22,
+          12
+        ]
+      ]
+    },
+    {
+      "index": 219,
+      "sum": 629,
+      "least_coordinate": 2,
+      "representations": [
+        [
+          2,
+          25
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          23,
+          10
+        ],
+        [
+          25,
+          2
+        ]
+      ]
+    },
+    {
+      "index": 220,
+      "sum": 634,
+      "least_coordinate": 3,
+      "representations": [
+        [
+          3,
+          25
+        ],
+        [
+          25,
+          3
+        ]
+      ]
+    },
+    {
+      "index": 221,
+      "sum": 637,
+      "least_coordinate": 14,
+      "representations": [
+        [
+          14,
+          21
+        ],
+        [
+          21,
+          14
+        ]
+      ]
+    },
+    {
+      "index": 222,
+      "sum": 640,
+      "least_coordinate": 8,
+      "representations": [
+        [
+          8,
+          24
+        ],
+        [
+          24,
+          8
+        ]
+      ]
+    },
+    {
+      "index": 223,
+      "sum": 641,
+      "least_coordinate": 4,
+      "representations": [
+        [
+          4,
+          25
+        ],
+        [
+          25,
+          4
+        ]
+      ]
+    },
+    {
+      "index": 224,
+      "sum": 648,
+      "least_coordinate": 18,
+      "representations": [
+        [
+          18,
+          18
+        ]
+      ]
+    },
+    {
+      "index": 225,
+      "sum": 650,
+      "least_coordinate": 5,
+      "representations": [
+        [
+          5,
+          25
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          25,
+          5
+        ]
+      ]
+    },
+    {
+      "index": 226,
+      "sum": 653,
+      "least_coordinate": 13,
+      "representations": [
+        [
+          13,
+          22
+        ],
+        [
+          22,
+          13
+        ]
+      ]
+    },
+    {
+      "index": 227,
+      "sum": 656,
+      "least_coordinate": 16,
+      "representations": [
+        [
+          16,
+          20
+        ],
+        [
+          20,
+          16
+        ]
+      ]
+    },
+    {
+      "index": 228,
+      "sum": 657,
+      "least_coordinate": 9,
+      "representations": [
+        [
+          9,
+          24
+        ],
+        [
+          24,
+          9
+        ]
+      ]
+    },
+    {
+      "index": 229,
+      "sum": 661,
+      "least_coordinate": 6,
+      "representations": [
+        [
+          6,
+          25
+        ],
+        [
+          25,
+          6
+        ]
+      ]
+    },
+    {
+      "index": 230,
+      "sum": 666,
+      "least_coordinate": 15,
+      "representations": [
+        [
+          15,
+          21
+        ],
+        [
+          21,
+          15
+        ]
+      ]
+    },
+    {
+      "index": 231,
+      "sum": 673,
+      "least_coordinate": 12,
+      "representations": [
+        [
+          12,
+          23
+        ],
+        [
+          23,
+          12
+        ]
+      ]
+    },
+    {
+      "index": 232,
+      "sum": 674,
+      "least_coordinate": 7,
+      "representations": [
+        [
+          7,
+          25
+        ],
+        [
+          25,
+          7
+        ]
+      ]
+    },
+    {
+      "index": 233,
+      "sum": 676,
+      "least_coordinate": 0,
+      "representations": [
+        [
+          0,
+          26
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          26,
+          0
+        ]
+      ]
+    }
+  ],
+  "oeis_prefix_verified": 87,
+  "novelty": "Independently reproduced in this session, already publicly refuted by trureturing",
+  "prior_source": "https://www.trureturing.org/research/oeis-a229140-stephan-least-coordinate-distinctness-refutation/",
+  "original_source": "https://oeis.org/A229140",
+  "catalogue": "https://lefttosolve.com/p/oeis-a229140",
+  "publication": "No submission made"
+}

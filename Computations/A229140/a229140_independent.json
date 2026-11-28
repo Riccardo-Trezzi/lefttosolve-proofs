@@ -1,0 +1,263 @@
+{
+  "method": "Exact BigInt enumeration independent of parent implementation",
+  "witnesses": [
+    {
+      "n": 628,
+      "k": 12,
+      "l": 22,
+      "sequenceIndex": 218,
+      "exclusions": [
+        {
+          "k": 0,
+          "residue": 628,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 1,
+          "residue": 627,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 2,
+          "residue": 624,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 3,
+          "residue": 619,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 4,
+          "residue": 612,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 5,
+          "residue": 603,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 6,
+          "residue": 592,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 7,
+          "residue": 579,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 8,
+          "residue": 564,
+          "lowerSquare": 529,
+          "upperSquare": 576
+        },
+        {
+          "k": 9,
+          "residue": 547,
+          "lowerSquare": 529,
+          "upperSquare": 576
+        },
+        {
+          "k": 10,
+          "residue": 528,
+          "lowerSquare": 484,
+          "upperSquare": 529
+        },
+        {
+          "k": 11,
+          "residue": 507,
+          "lowerSquare": 484,
+          "upperSquare": 529
+        }
+      ]
+    },
+    {
+      "n": 673,
+      "k": 12,
+      "l": 23,
+      "sequenceIndex": 231,
+      "exclusions": [
+        {
+          "k": 0,
+          "residue": 673,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 1,
+          "residue": 672,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 2,
+          "residue": 669,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 3,
+          "residue": 664,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 4,
+          "residue": 657,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 5,
+          "residue": 648,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 6,
+          "residue": 637,
+          "lowerSquare": 625,
+          "upperSquare": 676
+        },
+        {
+          "k": 7,
+          "residue": 624,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 8,
+          "residue": 609,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 9,
+          "residue": 592,
+          "lowerSquare": 576,
+          "upperSquare": 625
+        },
+        {
+          "k": 10,
+          "residue": 573,
+          "lowerSquare": 529,
+          "upperSquare": 576
+        },
+        {
+          "k": 11,
+          "residue": 552,
+          "lowerSquare": 529,
+          "upperSquare": 576
+        }
+      ]
+    }
+  ],
+  "interval": {
+    "lower": 625,
+    "upper": 676,
+    "lowerIndex": 216,
+    "upperIndex": 233
+  },
+  "block": [
+    {
+      "n": 625,
+      "k": 0,
+      "l": 25
+    },
+    {
+      "n": 626,
+      "k": 1,
+      "l": 25
+    },
+    {
+      "n": 628,
+      "k": 12,
+      "l": 22
+    },
+    {
+      "n": 629,
+      "k": 2,
+      "l": 25
+    },
+    {
+      "n": 634,
+      "k": 3,
+      "l": 25
+    },
+    {
+      "n": 637,
+      "k": 14,
+      "l": 21
+    },
+    {
+      "n": 640,
+      "k": 8,
+      "l": 24
+    },
+    {
+      "n": 641,
+      "k": 4,
+      "l": 25
+    },
+    {
+      "n": 648,
+      "k": 18,
+      "l": 18
+    },
+    {
+      "n": 650,
+      "k": 5,
+      "l": 25
+    },
+    {
+      "n": 653,
+      "k": 13,
+      "l": 22
+    },
+    {
+      "n": 656,
+      "k": 16,
+      "l": 20
+    },
+    {
+      "n": 657,
+      "k": 9,
+      "l": 24
+    },
+    {
+      "n": 661,
+      "k": 6,
+      "l": 25
+    },
+    {
+      "n": 666,
+      "k": 15,
+      "l": 21
+    },
+    {
+      "n": 673,
+      "k": 12,
+      "l": 23
+    },
+    {
+      "n": 674,
+      "k": 7,
+      "l": 25
+    },
+    {
+      "n": 676,
+      "k": 0,
+      "l": 26
+    }
+  ]
+}
