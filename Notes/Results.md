@@ -1,13 +1,15 @@
-# Results checked on 28 November 2026
+# Results checked on 29 November 2026
 
-The collection settles 17 distinct mathematical claims, comprising five true statements and twelve false conjectures. The count includes earlier results reproduced by these proofs. Multiple witnesses to one conjecture count once. Finite and conditional progress on A069923 and Erdős 366 is additional to that count.
+The collection settles 19 distinct mathematical claims, comprising five true statements and fourteen false conjectures. The count includes earlier results reproduced by these proofs. Multiple witnesses to one conjecture count once. Finite and conditional progress on A069923 and Erdős 366 is additional to that count.
 
-The latest addition gives a complete Lean refutation of the prime version of the Sigrist–Sloane conjecture in A375522. Starting from the greedy rule, it proves the exact reduced denominator minus numerator at step 42 equals five. The earlier arithmetic counterexample is the same result. [Proof](../Lean/Full/A375522.lean) · [Explanation and source interpretation](A375522Formal.md).
+The latest additions are Felix Huber's ellipse conjecture A386539 and Ralf Stephan's distinctness conjecture A229140, both false. Their counterexamples have previous public records, which the notes credit. A386539 is a second, related catalogue statement whose universal assertion was already refuted by the circle example. A229140 has a complete Lean refutation in the represented value formulation, with sequence indices reconstructed separately. [Ellipse note](A386539.md) · [Distinctness note](A229140.md).
 
 ## False conjectures
 
 | Named claim | Counterexample | Verification |
 | --- | --- | --- |
+| Felix Huber's ellipse conjecture, A386539 | Semiaxes four and three, area 28 at integer centers and area 30 at (1/2,1/4). | Exact Lean negation of the catalogue statement, with executable hull area and a written geometric interpretation. Prior equal axis refutation credited. [Proof](A386539.md). |
+| Ralf Stephan's least coordinate distinctness conjecture, A229140 | 628 and 673 both have least first coordinate 12, between consecutive squares 625 and 676. | Complete Lean refutation on represented values and three exact sequence reconstructions. Earlier trureturing refutation credited. [Proof](A229140.md). |
 | Felix Huber's conjecture on lattice polygons, A386538 | Radius seven, area 138 at integer centers and area 139 at (1/4,1/8). Radius twelve gives 424 and 425. | Lean for arbitrary boundary chains and exact witnesses, with the written geometric bridge. [Proof](AreaCertificate.md). |
 | Zhi Wei Sun's distinct prime ratio conjecture, A263427, k = 8 | 70116687/4124511 = 70117707/4124571 = 17. | Exact prime counting, independent sieves and Lean integer equalities. [Proof](A263427.md). |
 | Vladimir Shevelev's conjecture on multiples of three, A260577 | 19355721 multiples and 19355722 other terms in the prefix of length 38711443. | Two independent exact algorithms. [Proof](A260577.md). |
