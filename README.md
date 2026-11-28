@@ -4,6 +4,10 @@ Research by Riccardo Trezzi with OpenAI Codex. This repository records the mathe
 
 **Geometry highlight.** A polygon with integer vertices in a disk of radius 7 has maximum area 138 when the center has integer coordinates. Moving the center to (1/4, 1/8) permits area 139. A second counterexample at radius 12 increases the area from 424 to 425. [Illustrated proof and Lean certificate](Notes/AreaCertificate.md).
 
+## Verified release of 28 November 2026
+
+[GitHub Actions run 46195019887](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46195019887) passed both jobs on [source revision b2cd9e3](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/commit/b2cd9e3354193176ea1a22b39f5df1e3bd0dc52d). All 36 Lean proof files compiled, including the six catalogue targets and the two geometric counterexamples in chain form. The [Lean report](Evidence/lean.json) records the SHA256 digest for every proof file, the compiler version and the axiom dependencies of each audited declaration. All 20 [computational checks](Evidence/computations-ci.json) passed. Several checks independently reproduce the same result. The tables below give the precise scope for each mathematical claim.
+
 ## Lean targets
 
 | Catalogue target | What the proof establishes | Existing public record |
