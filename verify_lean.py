@@ -64,6 +64,11 @@ def main():
                 if direction == "disproof":
                     typ = "¬ (" + typ + ")"
                 extra += f"\nexample : {typ} := @_root_.{required}\n#print axioms {required}\n"
+            elif source.parent.name == "Full" and source.stem == "A375522":
+                required = "A375522.disproof"
+                extra += "\nexample : ¬ _root_.A375522.conjecture := @_root_.A375522.disproof\n"
+                extra += "example : ((_root_.A375522.partialSum 42).den : ℤ) - (_root_.A375522.partialSum 42).num = 5 := @_root_.A375522.counterexample\n"
+                extra += "#print axioms A375522.disproof\n#print axioms A375522.counterexample\n"
             elif source.stem == "GapConstruction":
                 extra += "\n#print axioms OMA.GapConstruction.arbitrarily_long_gaps\n"
             if "#print axioms" not in content + extra:
@@ -86,7 +91,7 @@ def main():
             print(("PASS " if ok else "FAIL ") + record["file"], flush=True)
             return record
 
-        files = sorted((ROOT / "Lean/Targets").glob("*.lean")) + sorted((ROOT / "Lean/Partial").rglob("*.lean"))
+        files = sorted((ROOT / "Lean/Targets").glob("*.lean")) + sorted((ROOT / "Lean/Full").rglob("*.lean")) + sorted((ROOT / "Lean/Partial").rglob("*.lean"))
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
             records = list(pool.map(check, files))
     args.output.parent.mkdir(parents=True,exist_ok=True)
@@ -96,3 +101,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
