@@ -87,6 +87,34 @@
       }
     },
     {
+      "file": "Lean/Full/A375522.lean",
+      "sha256": "2205ee375a7794551f2a1afbaa4ef232c757de16eb6907e517b0e5e24b69718f",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "A375522.counterexample": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A375522.disproof": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A375522.greedy_denominator_minimal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A375522.greedy_rule": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
       "file": "Lean/Partial/A069923/AdaptiveTransferObstruction.lean",
       "sha256": "66584b2eade922439b3c0a64162edff6d0d69ad8021be65e938f3d2f5cf4fade",
       "returncode": 0,

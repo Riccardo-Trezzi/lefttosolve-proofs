@@ -1,0 +1,374 @@
+{
+  "verified": true,
+  "method": "Independent BigInt rational prefix and lcm modulus descent",
+  "counterexampleIndex": 42,
+  "reducedDenominatorMinusNumerator": 5,
+  "prefix": [
+    {
+      "n": 1,
+      "p": "2",
+      "a": "1",
+      "deficitNumerator": "1",
+      "deficitDenominator": "2"
+    },
+    {
+      "n": 2,
+      "p": "3",
+      "a": "1",
+      "deficitNumerator": "1",
+      "deficitDenominator": "6"
+    },
+    {
+      "n": 3,
+      "p": "5",
+      "a": "2",
+      "deficitNumerator": "1",
+      "deficitDenominator": "15"
+    },
+    {
+      "n": 4,
+      "p": "7",
+      "a": "3",
+      "deficitNumerator": "2",
+      "deficitDenominator": "105"
+    },
+    {
+      "n": 5,
+      "p": "11",
+      "a": "5",
+      "deficitNumerator": "1",
+      "deficitDenominator": "1155"
+    },
+    {
+      "n": 6,
+      "p": "13",
+      "a": "89",
+      "deficitNumerator": "2",
+      "deficitDenominator": "1336335"
+    },
+    {
+      "n": 7,
+      "p": "17",
+      "a": "39304",
+      "deficitNumerator": "1",
+      "deficitDenominator": "892896284280"
+    }
+  ],
+  "steps": [
+    {
+      "n": 8,
+      "p": "19",
+      "Dmodp": "17",
+      "u": "2",
+      "Dmodu": "0",
+      "gcd": "2",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 9,
+      "p": "23",
+      "Dmodp": "15",
+      "u": "8",
+      "Dmodu": "0",
+      "gcd": "8",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 10,
+      "p": "29",
+      "Dmodp": "1",
+      "u": "28",
+      "Dmodu": "0",
+      "gcd": "28",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 11,
+      "p": "31",
+      "Dmodp": "28",
+      "u": "3",
+      "Dmodu": "0",
+      "gcd": "3",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 12,
+      "p": "37",
+      "Dmodp": "11",
+      "u": "26",
+      "Dmodu": "0",
+      "gcd": "26",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 13,
+      "p": "41",
+      "Dmodp": "21",
+      "u": "20",
+      "Dmodu": "0",
+      "gcd": "20",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 14,
+      "p": "43",
+      "Dmodp": "22",
+      "u": "21",
+      "Dmodu": "0",
+      "gcd": "21",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 15,
+      "p": "47",
+      "Dmodp": "39",
+      "u": "8",
+      "Dmodu": "0",
+      "gcd": "8",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 16,
+      "p": "53",
+      "Dmodp": "20",
+      "u": "33",
+      "Dmodu": "0",
+      "gcd": "33",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 17,
+      "p": "59",
+      "Dmodp": "29",
+      "u": "30",
+      "Dmodu": "0",
+      "gcd": "30",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 18,
+      "p": "61",
+      "Dmodp": "15",
+      "u": "46",
+      "Dmodu": "0",
+      "gcd": "46",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 19,
+      "p": "67",
+      "Dmodp": "66",
+      "u": "1",
+      "Dmodu": "0",
+      "gcd": "1",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 20,
+      "p": "71",
+      "Dmodp": "19",
+      "u": "52",
+      "Dmodu": "0",
+      "gcd": "52",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 21,
+      "p": "73",
+      "Dmodp": "17",
+      "u": "56",
+      "Dmodu": "0",
+      "gcd": "56",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 22,
+      "p": "79",
+      "Dmodp": "45",
+      "u": "34",
+      "Dmodu": "0",
+      "gcd": "34",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 23,
+      "p": "83",
+      "Dmodp": "79",
+      "u": "4",
+      "Dmodu": "0",
+      "gcd": "4",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 24,
+      "p": "89",
+      "Dmodp": "0",
+      "u": "89",
+      "Dmodu": "0",
+      "gcd": "89",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 25,
+      "p": "97",
+      "Dmodp": "4",
+      "u": "93",
+      "Dmodu": "0",
+      "gcd": "93",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 26,
+      "p": "101",
+      "Dmodp": "0",
+      "u": "101",
+      "Dmodu": "0",
+      "gcd": "101",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 27,
+      "p": "103",
+      "Dmodp": "0",
+      "u": "103",
+      "Dmodu": "0",
+      "gcd": "103",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 28,
+      "p": "107",
+      "Dmodp": "3",
+      "u": "104",
+      "Dmodu": "0",
+      "gcd": "104",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 29,
+      "p": "109",
+      "Dmodp": "9",
+      "u": "100",
+      "Dmodu": "0",
+      "gcd": "100",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 30,
+      "p": "113",
+      "Dmodp": "57",
+      "u": "56",
+      "Dmodu": "0",
+      "gcd": "56",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 31,
+      "p": "127",
+      "Dmodp": "104",
+      "u": "23",
+      "Dmodu": "0",
+      "gcd": "23",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 32,
+      "p": "131",
+      "Dmodp": "0",
+      "u": "131",
+      "Dmodu": "0",
+      "gcd": "131",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 33,
+      "p": "137",
+      "Dmodp": "27",
+      "u": "110",
+      "Dmodu": "0",
+      "gcd": "110",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 34,
+      "p": "139",
+      "Dmodp": "132",
+      "u": "7",
+      "Dmodu": "0",
+      "gcd": "7",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 35,
+      "p": "149",
+      "Dmodp": "57",
+      "u": "92",
+      "Dmodu": "0",
+      "gcd": "92",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 36,
+      "p": "151",
+      "Dmodp": "23",
+      "u": "128",
+      "Dmodu": "96",
+      "gcd": "128",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 37,
+      "p": "157",
+      "Dmodp": "52",
+      "u": "105",
+      "Dmodu": "0",
+      "gcd": "105",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 38,
+      "p": "163",
+      "Dmodp": "38",
+      "u": "125",
+      "Dmodu": "100",
+      "gcd": "125",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 39,
+      "p": "167",
+      "Dmodp": "36",
+      "u": "131",
+      "Dmodu": "0",
+      "gcd": "131",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 40,
+      "p": "173",
+      "Dmodp": "0",
+      "u": "173",
+      "Dmodu": "0",
+      "gcd": "173",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 41,
+      "p": "179",
+      "Dmodp": "178",
+      "u": "1",
+      "Dmodu": "0",
+      "gcd": "1",
+      "reducedDeficitNumerator": "1"
+    },
+    {
+      "n": 42,
+      "p": "181",
+      "Dmodp": "56",
+      "u": "125",
+      "Dmodu": "5",
+      "gcd": "25",
+      "reducedDeficitNumerator": "5"
+    }
+  ]
+}
