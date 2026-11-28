@@ -87,6 +87,58 @@
       }
     },
     {
+      "file": "Lean/Targets/oeis-a386539.lean",
+      "sha256": "8ce0c5b3e7b61b1e317de11555a2839b4ba26f222404bcea7d3ab79defb0bf32",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.disproof": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "EllipseCounterexample.inEllipse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "EllipseCounterexample.shiftedArea": [
+          "propext"
+        ],
+        "EllipseCounterexample.centeredArea": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Full/A229140.lean",
+      "sha256": "95bbbb4fc9539e5328cf4aee287d5af4f23ff57de02ad4f326aa1b41247abadf",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "A229140.zero_iff_square": [
+          "Quot.sound",
+          "propext"
+        ],
+        "A229140.least_628": [
+          "Quot.sound",
+          "propext"
+        ],
+        "A229140.least_673": [
+          "Quot.sound",
+          "propext"
+        ],
+        "A229140.consecutive_zeros": [
+          "Quot.sound",
+          "propext"
+        ],
+        "A229140.disproof": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
       "file": "Lean/Full/A375522.lean",
       "sha256": "2205ee375a7794551f2a1afbaa4ef232c757de16eb6907e517b0e5e24b69718f",
       "returncode": 0,
