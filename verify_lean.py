@@ -15,6 +15,7 @@ FORMAL_REV = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
 MATHLIB_REV = "0df444a360eaa60ab8c11dca51a86af692955474"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 TARGETS = {
+    "oeis-a386539": ("disproof", "OMA.S_oeis_a386539.main"),
     "oeis-a255401": ("disproof", "OMA.S_oeis_a255401.main"),
     "oeis-a098664": ("solution", "OMA.S_oeis_a098664.main"),
     "Arxiv.1609.08688.maximalLength_four": ("solution", "Arxiv.«1609.08688».maximalLength_four"),
@@ -69,6 +70,12 @@ def main():
                 extra += "\nexample : ¬ _root_.A375522.conjecture := @_root_.A375522.disproof\n"
                 extra += "example : ((_root_.A375522.partialSum 42).den : ℤ) - (_root_.A375522.partialSum 42).num = 5 := @_root_.A375522.counterexample\n"
                 extra += "#print axioms A375522.disproof\n#print axioms A375522.counterexample\n"
+            elif source.parent.name == "Full" and source.stem == "A229140":
+                required = "A229140.disproof"
+                extra += "\nexample : ¬ _root_.A229140.conjecture := @_root_.A229140.disproof\n"
+                extra += "example : _root_.A229140.IsLeastCoord 628 12 := @_root_.A229140.least_628\n"
+                extra += "example : _root_.A229140.IsLeastCoord 673 12 := @_root_.A229140.least_673\n"
+                extra += "#print axioms A229140.disproof\n"
             elif source.stem == "GapConstruction":
                 extra += "\n#print axioms OMA.GapConstruction.arbitrarily_long_gaps\n"
             if "#print axioms" not in content + extra:
