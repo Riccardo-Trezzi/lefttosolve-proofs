@@ -1,0 +1,792 @@
+{
+  "toolchain": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "results": [
+    {
+      "file": "Lean/Targets/Arxiv.1609.08688.maximalLength_four.lean",
+      "sha256": "4c9582fdd1d62fca209eb82b4c78f9da19d0d7af31922b7e11182fa45145e7af",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Targets/Erdos1074.erdos_1074.variants.EHSNumbers_init.lean",
+      "sha256": "97e1eab46d636d1acaefcaa13d8e9f8463ac4ac9876bf7ff2e9999f5e2e72903",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Targets/Erdos1074.erdos_1074.variants.PillaiPrimes_init.lean",
+      "sha256": "104c9ab7a45b69cf12cc0da7693154c76582ea6c4d285d6d3da105baa309abdb",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Targets/Erdos359.erdos_359.variants.isGoodFor_1_low_values.lean",
+      "sha256": "0e21756d2b25194ed1e443a1ef0c0ae7b4c3f0fc136b69d6e40de5b14aef4efe",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Targets/oeis-a098664.lean",
+      "sha256": "dad1be62e2d5898a353fe262a15ae024cb326d948ed84ce72599efa3051440ec",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Targets/oeis-a255401.lean",
+      "sha256": "a81385a0cd6b6471dcf5bcb9dfa265ca470e846e361b57ff6494b92b3a997cbf",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.disproof": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A255401Certificate.witness_property": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/AdaptiveTransferObstruction.lean",
+      "sha256": "66584b2eade922439b3c0a64162edff6d0d69ad8021be65e938f3d2f5cf4fade",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "AdaptiveTransferObstruction.forced_prime_order": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "AdaptiveTransferObstruction.forced_prime_divisor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/AdaptiveTransferProduct.lean",
+      "sha256": "ce21a4eb01123c76b14118da52fbdbc34c59c0eb5ebd01fe53266e4737221ca2",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "AdaptiveTransferObstruction.forced_prime_order": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "AdaptiveTransferObstruction.forced_prime_divisor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "AdaptiveTransferObstruction.forced_prime_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "AdaptiveTransferObstruction.forced_prime_count_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "AdaptiveTransferObstruction.interval_prime_count_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "AdaptiveTransferObstruction.no_base_prime_of_small_period": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/Certificates251_300_upstream_tail_sieve_minimal.lean",
+      "sha256": "b40fa3380a068689852c75504a40130b75412c5f99491185bedce2482875cc25",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "GeneratedPrimeCertificates.verified_from_251_to_300": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GeneratedPrimeCertificates.verified_available_from_251_to_300": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/CompositeCoverCertificate.lean",
+      "sha256": "d29e018b8f4dfc87381c9bf9f30a22cd38ea3f62273b7c214e9c851065335717",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "CompositeCoverCertificates.not_prime_of_composite_certificate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CompositeCoverCertificates.prime_offset_allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CompositeCoverCertificates.original_a_eq_zero_of_cover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CompositeCoverCertificates.checked_cover49": [
+          "Quot.sound",
+          "propext"
+        ],
+        "CompositeCoverCertificates.only_two_possible_prime_offsets49": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/FixedCoverObstruction.lean",
+      "sha256": "85bd13910da4ae55f348310b7a5850d53539c3bfdabf886e9450bc559fc323f9",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.FixedCoverObstruction.bounded_coprime_offset": [
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.FixedCoverObstruction.eventual_uncovered_offset": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/GapConstruction.lean",
+      "sha256": "5892b88f28a0f775480f834007f838c8f8e00eff21154abfc00b6a6b449f0d68",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.GapConstruction.arbitrarily_long_gaps": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/GapConstructionScope.lean",
+      "sha256": "c52a6e831f309d1077f3937085d852d953f2e39376d744359e26d48f6355028a",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.GapConstruction.index_add_two_le_nth_prime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.GapConstruction.factorial_gap_length_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.GapConstruction.factorial_gap_length_lt": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/ModularPowerCertificate.lean",
+      "sha256": "efc9aacf77dbf9f350ae69cb45d71a31c6744fe13ca9756869a472b0373b6ce7",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "PrimeCertificate.modularPower_cast": [
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeCertificate.pow_eq_one_of_certificate": [
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeCertificate.pow_ne_one_of_certificate": [
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeCertificate.prime_of_lucas_certificate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeCertificate.prime_of_lucas_certificate_fast": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/PatternDeletionCertificate.lean",
+      "sha256": "622ee4a4a0591b03dab1f6e4159cdd39d0fb43b8a6d337ec7af48365743e5dd9",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "PatternDeletionCertificate.lost_subset_affected": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PatternDeletionCertificate.affected_card_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PatternDeletionCertificate.retained_card_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PatternDeletionCertificate.occurrences_card_le_retained_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PatternDeletionCertificate.pattern_deletion_card_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/PeriodMultiplierCertificate.lean",
+      "sha256": "4c17ae6e4e7263dd7013e0ff95f15b2f25029554b0cc79757fdd7f149cc96759",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "PeriodMultiplierCertificate.remainder_divisibility_of_divisor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PeriodMultiplierCertificate.odd_multiplier_excludes_offset_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PeriodMultiplierCertificate.double_multiplier_excludes_offset_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/PeriodRemainderCertificate.lean",
+      "sha256": "4a3a721dc5028363123967f4ff5eba8d364d2ffa31d38daf4f76e837e563c488",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "PeriodRemainderCertificate.remainder_divisibility": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PeriodRemainderCertificate.small_remainder_forces_fermat_exception": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PeriodRemainderCertificate.exception_at_five": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/PrimeCountSieve.lean",
+      "sha256": "dd0e2346ecd05f607a6173340739fbae15bd0d30b6e8b59ca12967a0a997fea3",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "PrimeCountSieve.prime_survives": [
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeCountSieve.prime_count_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/PrimeIntervalBridge.lean",
+      "sha256": "1b198e127ead06efb2008138d4de1246761bc1a47fe90fa04b22766367fbb793",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "PrimeIntervalBridge.lower_bound_of_prime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeIntervalBridge.lower_bound_of_prime_offset": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeIntervalBridge.lower_bound_of_prime_offset_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeIntervalBridge.zero_of_offsets_composite": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeIntervalBridge.disproof_of_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A069923/TailPowerCertificate.lean",
+      "sha256": "98124c2bc61ebed5910c9f161a5a4e800dc77c417318e37ccb0597387810f2ed",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "PrimeCertificateTail.powerAcc_cast": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PrimeCertificateTail.prime_of_lucas_certificate_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/A386538/Certificate.lean",
+      "sha256": "1feb7a6a98d6176839979baddb48ac149056b60438471e947913d8609d923fb6",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "A386538Certificate.strict_shoelace_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A386538Certificate.all_origin_disk_lattice_points_supported": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A386538Certificate.shifted_vertex_containment": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A386538Certificate.shifted_supports_own_vertices": []
+      }
+    },
+    {
+      "file": "Lean/Partial/A386538/ChainBound.lean",
+      "sha256": "cc75e9122b69c103354a0a7cf33423d255355f4bc16c5c7cf92ccd32468948cc",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "A386538Chains.origin_area_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A386538Chains.base_attains": [],
+        "A386538Chains.shifted_attains": [],
+        "A386538Chains.shifted_convex_boundary": [],
+        "A386538Chains.strict_area_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A386538Chains.base_convex_boundary": [],
+        "A386538Chains.strict_area_gap_all_integer_centers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A386538Chains.Radius12.base_attains": [],
+        "A386538Chains.Radius12.shifted_attains": [],
+        "A386538Chains.Radius12.convex_boundaries": [],
+        "A386538Chains.Radius12.strict_area_gap_all_integer_centers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Arithmetic.lean",
+      "sha256": "fac0ee3f42de8cdc020f7b949dede32db932455a47914f79728fe36bbde9088a",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "ArithmeticCertificates.permuted_coefficients_have_integer_root": [],
+        "ArithmeticCertificates.two_equal_prime_index_ratios": [],
+        "ArithmeticCertificates.residue_witness": []
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/ClassDescentLocalBlock4642_5000.lean",
+      "sha256": "aea9ee8a8fde6522e116823ea1a38fa48c06e4fbeccba32f2ad00431a0540916",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366ClassDescentLocal.table_certified": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366ClassDescentLocal.table_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366ClassDescentLocal.all_listed_exclusions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/ClassDescentLocalCertificates.lean",
+      "sha256": "de98378db7d4750eeb85a5e63237b056848a4a3fe7f2ee4200beb91775e37511",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366ClassDescentLocal.necessary_residues": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366ClassDescentLocal.obstruction_excludes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/ClassDescentPrimeSupport.lean",
+      "sha256": "6adb9bbf0e9a3aa37df779bac9de3354220ef976fba24dfa4fe3f7b95eca5ae9",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366PrimeSupport.coefficient_obstruction": [
+          "propext"
+        ],
+        "Erdos366PrimeSupport.B4831_q32": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366PrimeSupport.B4903_q32": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366PrimeSupport.B4999_q32": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/CubicCompanionBijection.lean",
+      "sha256": "42ad54e3038581a158e490133a3202cfabc07019491e82aaa29ea68dea96ebf0",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366CubicCompanion.companion_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366CubicCompanion.companion_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366CubicCompanion.companion_reverse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/DavenportCubingObstruction.lean",
+      "sha256": "0addb4f05260ae9167072d2001b45911b890c9168b0db348195b13e1da708213",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366Davenport.quotient_mod_nine": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366Davenport.neighbor_mod_twentyseven": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366Davenport.neighbor_not_full": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/DavenportRationalObstruction.lean",
+      "sha256": "6a9abcdf23aacd5acc31664bd60f6dbdbc8f1c7c852c8e230b87cb9c165099b0",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366Davenport.quotient_mod_nine": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366Davenport.neighbor_mod_twentyseven": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366Davenport.neighbor_not_full": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RationalMonicParameter.integer_of_monic_integer_value": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RationalMonicParameter.integer_parameter_of_davenport_integer_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RationalMonicParameter.davenport_integer_parameter_and_equation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366Davenport.rational_quotient_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366Davenport.normalized_cube_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/PellCubingObstruction.lean",
+      "sha256": "210ae29e5fb57fa7a8b4d3d1b38e1126ddea512ec41b9a2bb8df5c263792b200",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366PellCubing.cubing_never_solves": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366PellCubing.no_pair_in_cubing_family": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/PellModularObstruction.lean",
+      "sha256": "263c02af866d01ed2b3347bbd278093ea00a760c32d0f39e3eecf5badd5410cf",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366PellModular.fifteen_dvd_index": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366PellModular.full_pair_fifteen_dvd": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366PellModular.prime_power_index_impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/RationalMonicParameter.lean",
+      "sha256": "601ae18a237a585681b324c671059ee69f1b7549ba7ec379df3d0bb05e764de0",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "RationalMonicParameter.integer_of_monic_integer_value": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RationalMonicParameter.integer_parameter_of_davenport_integer_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RationalMonicParameter.davenport_integer_parameter_and_equation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/SquareClassThreeLocal.lean",
+      "sha256": "7d36151b37fb44e16fabd8c3ede045d3c8e5a57525919a4eda01fd24b06e67e5",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366SquareClassThree.core_mod_nine": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/SwappedMonicWitness.lean",
+      "sha256": "659ee7d5874a83308dbefced0afa7a329d4ddedba8b968bd75de00ebd62c622f",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366Witness.from_weighted_cubes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366SwappedMonic.from_signed_norm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/ThueModularExclusionsV4.lean",
+      "sha256": "f53f046ceec5ec46aa56eafaedaed9bd7d3c11ae3ed82cc7d5e5fe586820fa11",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366ThueLocal.B4703_form2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366ThueLocal.B4703_form3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366ThueLocal.B4727_form2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos366ThueLocal.B4727_form3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Partial/Erdos366/WeightedCubeWitness.lean",
+      "sha256": "09474fb34d1b1525b756be99cfcd788cd3829894920463b353c3e965bf827ca3",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "Erdos366Witness.from_weighted_cubes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  ]
+}
