@@ -1,0 +1,121 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "packages": {
+    "python-flint": "0.9.0",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "PowerShell": false,
+  "checks": [
+    {
+      "check": "Bessel complete at 128 and 256 bits",
+      "exit_code": 0,
+      "seconds": 6.746,
+      "output_sha256": "cbcaa7de7ceacabbebaa47ac8a0da595a3d234083d60323c41f88cb9814b5c7e"
+    },
+    {
+      "check": "Bessel independent enumeration",
+      "exit_code": 0,
+      "seconds": 4.841,
+      "output_sha256": "acd2486c2ae69dba54b36f5af7c2d1f83d666151a8184a6ecd70935f9c3f853c"
+    },
+    {
+      "check": "Bessel minimal contradiction",
+      "exit_code": 0,
+      "seconds": 0.037,
+      "output_sha256": "3916fb4222bb8f6b37ba9322ba23608d6bd5b29fa03aeab055e07f918e803a73"
+    },
+    {
+      "check": "A255401 exact divisors",
+      "exit_code": 0,
+      "seconds": 0.028,
+      "output_sha256": "49a42d1952d2ba87fd37d7a6eeccc42eb223f3d52acd021dbb9c4049a41d3a51"
+    },
+    {
+      "check": "A260577 segmented factorization",
+      "exit_code": 0,
+      "seconds": 9.004,
+      "output_sha256": "16431184e1e48df6020c78e1c1f3b9d9332b8d1eef2f9ad3a2553d13a24bcb95"
+    },
+    {
+      "check": "A322859 polynomial factorization",
+      "exit_code": 0,
+      "seconds": 0.017,
+      "output_sha256": "37c6e5e4f42ea1baff491a620fa04d9b9afa37c6b3e53b28ac15bd0f1800b61a"
+    },
+    {
+      "check": "A373650 finite group arithmetic",
+      "exit_code": 0,
+      "seconds": 0.021,
+      "output_sha256": "8dd770951b19a133eb4ed3c7f61961175c0d9f7f4e39fb184b8c301dd5391218"
+    },
+    {
+      "check": "A375522 modular certificate",
+      "exit_code": 0,
+      "seconds": 0.051,
+      "output_sha256": "6202368b90bf7e2661b7b22f7b09882f6ffdab616b079b5268c22e58f8b055b0"
+    },
+    {
+      "check": "A375522 independent modular certificate",
+      "exit_code": 0,
+      "seconds": 0.027,
+      "output_sha256": "74e2fd63622914cf93769dcbbc92a6500d66c28ae786632cbaaa87b9effab1dd"
+    },
+    {
+      "check": "A375522 recursive modular certificate",
+      "exit_code": 0,
+      "seconds": 0.019,
+      "output_sha256": "7393c71fdd92273efad273e43a1b0e1b6ca0d1d861a446caab771fa0ecc1b5b1"
+    },
+    {
+      "check": "A263427 segmented prime count",
+      "exit_code": 0,
+      "seconds": 0.154,
+      "output_sha256": "a00f1be6cd9145ea6404a0439d4c635c931312f231a348d991f2df45e0a6e78c"
+    },
+    {
+      "check": "A263427 full independent sieve",
+      "exit_code": 0,
+      "seconds": 0.545,
+      "output_sha256": "6a254efed405a97556e351d172db31b56384fffffce676bb854043c3a2597d52"
+    },
+    {
+      "check": "A263427 independent SymPy prime count",
+      "exit_code": 0,
+      "seconds": 0.267,
+      "output_sha256": "8725823ceef03a7592483d94161094adf0612970f583810314059d55f01f5d01"
+    },
+    {
+      "check": "A086551 complete minimality check",
+      "exit_code": 0,
+      "seconds": 0.546,
+      "output_sha256": "7f4c759689076bc31cf0c41552ca149003da6522b49707e6c23b7973779249d2"
+    },
+    {
+      "check": "A386538 radius seven",
+      "exit_code": 0,
+      "seconds": 0.023,
+      "output_sha256": "309ecf15620e152263296eb4e936c2fcb1333673cc2a335a49eb184e74c20dae"
+    },
+    {
+      "check": "A386538 radius twelve",
+      "exit_code": 0,
+      "seconds": 0.019,
+      "output_sha256": "0698dde54770b9556770b3abba13840370ab6dc607781e170390b0fe6cd331b5"
+    },
+    {
+      "check": "A255401 additional prime factors",
+      "exit_code": 0,
+      "seconds": 0.03,
+      "output_sha256": "96bc6fd4b43f7c915215fd8d69edc26b87d1abfe63323c9e50204109c6ef9452"
+    },
+    {
+      "check": "A255401 two independent divisor enumerations",
+      "exit_code": 0,
+      "seconds": 0.131,
+      "output_sha256": "5f04f57cbcd7d1cb72b8820743c2831cfdda2842c805dc10e18619fa3b2c00b6"
+    }
+  ],
+  "passed": true
+}

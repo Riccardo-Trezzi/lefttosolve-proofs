@@ -1,0 +1,67 @@
+[
+  {
+    "target": "Erdos1074.erdos_1074.variants.EHSNumbers_init",
+    "source_sha256": "97e1eab46d636d1acaefcaa13d8e9f8463ac4ac9876bf7ff2e9999f5e2e72903",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "historical_exit": 0,
+    "source_hash_matches": true
+  },
+  {
+    "target": "Arxiv.1609.08688.maximalLength_four",
+    "source_sha256": "4c9582fdd1d62fca209eb82b4c78f9da19d0d7af31922b7e11182fa45145e7af",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "historical_exit": 0,
+    "source_hash_matches": true
+  },
+  {
+    "target": "Erdos1074.erdos_1074.variants.PillaiPrimes_init",
+    "source_sha256": "104c9ab7a45b69cf12cc0da7693154c76582ea6c4d285d6d3da105baa309abdb",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "historical_exit": 0,
+    "source_hash_matches": true
+  },
+  {
+    "target": "Erdos359.erdos_359.variants.isGoodFor_1_low_values",
+    "source_sha256": "0e21756d2b25194ed1e443a1ef0c0ae7b4c3f0fc136b69d6e40de5b14aef4efe",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "historical_exit": 0,
+    "source_hash_matches": true
+  },
+  {
+    "target": "oeis-a098664",
+    "source_sha256": "dad1be62e2d5898a353fe262a15ae024cb326d948ed84ce72599efa3051440ec",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "source_hash_matches": true,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "target": "oeis-a255401",
+    "archived_sha256": "9920c4549656f6e9202175334406b444d5c170e4ee753993647e5015003bb2e4",
+    "report": [
+      "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'A255401Certificate.witness_property' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "publication_edit": "Import points to the identical statement under its official module name."
+  }
+]
