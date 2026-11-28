@@ -1,0 +1,56 @@
+name: Verify proofs
+on:
+  push:
+    paths-ignore:
+      - 'README.md'
+      - 'Sources.md'
+      - 'Notes/**'
+      - 'Evidence/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean and check out the source of the statements
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=4.33.1
+          curl -fLsS --retry 3 "https://github.com/leanprover/lean4/releases/download/v${version}/lean-${version}-linux.tar.zst" -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          rm "$RUNNER_TEMP/lean.tar.zst"
+          echo "$RUNNER_TEMP/lean-${version}-linux/bin" >> "$GITHUB_PATH"
+          git init -q "$RUNNER_TEMP/formal"
+          git -C "$RUNNER_TEMP/formal" fetch -q --depth 1 https://github.com/google-deepmind/formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+          git -C "$RUNNER_TEMP/formal" checkout -q FETCH_HEAD
+      - name: Fetch mathlib build products
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP/formal"
+          lake exe cache get || { sleep 30; lake exe cache get; }
+      - name: Compile the targets and audit transitive axioms
+        run: python3 verify_lean.py "$RUNNER_TEMP/formal" --jobs 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lean-audit
+          path: Evidence/lean.json
+          if-no-files-found: ignore
+  arithmetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r Computations/requirements.txt
+      - run: python Computations/verify_all.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: computations
+          path: Computations/validation.json
