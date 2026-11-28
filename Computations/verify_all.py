@@ -30,6 +30,11 @@ jobs = [
 ]
 commands = [(name, [sys.executable, str(ROOT/path)]) for name,path in jobs]
 additional = [
+    ('A386539 exact ellipse certificate', [sys.executable, str(ROOT/'A386539/verify_ellipse.py')]),
+    ('A386539 independent convex hull certificate', [sys.executable, str(ROOT/'A386539/verify_independent.py')]),
+    ('A229140 exact lattice enumeration', ['node', str(ROOT/'A229140/verify_enumeration.mjs')]),
+    ('A229140 independent BigInt reconstruction', ['node', str(ROOT/'A229140/verify_independent.cjs')]),
+    ('A229140 reconstruction and OEIS prefix', ['node', str(ROOT/'A229140/verify_with_source.cjs')]),
     ('A375522 independent BigInt certificate', ['node', str(ROOT/'A375522/verify_a375522.mjs')]),
     ('A086551 complete minimality check', [sys.executable, str(ROOT/'A086551/verify_a086551.py'), '--exhaustive']),
     ('A386538 radius seven', [sys.executable, str(ROOT/'A386538/radius7/verify_a386538.py')]),
