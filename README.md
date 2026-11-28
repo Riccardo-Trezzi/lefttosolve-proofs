@@ -2,6 +2,8 @@
 
 Research by Riccardo Trezzi with OpenAI Codex. This repository records the mathematical statements, the source of each proof, and the evidence for exactly what was checked. It includes six Lean proofs of complete catalogue targets, finite results for two further problems, arithmetic certificates, and reproducible computational counterexamples. Independent proof scripts and alternative witnesses can prove an already credited result.
 
+**Geometry highlight.** A polygon with integer vertices in a disk of radius 7 has maximum area 138 when the center has integer coordinates. Moving the center to (1/4, 1/8) permits area 139. A second counterexample at radius 12 increases the area from 424 to 425. [Illustrated proof and Lean certificate](Notes/AreaCertificate.md).
+
 ## Lean targets
 
 | Catalogue target | What the proof establishes | Existing public record |
@@ -26,7 +28,7 @@ The exact target files are in [Lean/Targets](Lean/Targets). Two locally mirrored
 | A322859 | Permuting the first twelve coefficients gives a polynomial with root −2, so x+2 divides it. The original coefficient order is a separate assertion. | Exact polynomial division, coefficient table and enumeration, plus Lean evaluation. The registry’s current formal target omits the assertion about permuted coefficients. |
 | A373650 | The known term 72 and the prime 37 give residue 35 = 37−2. | Group classification argument for orders 73 through 76, arithmetic checks and a Lean residue equality. |
 | A375522 | At step 42 the reduced denominator minus numerator is 5. | Three exact modular calculations. The interpretation using the nth prime follows the author’s worked examples and seminar. The entry’s title uses a different expression. |
-| A386538 | At radius 7 the maximal area with lattice center is 138. Center (1/4, 1/8) admits a lattice polygon of area 139. At radius 12 the corresponding figures are 424 and 425 with center (3/10, 0). | Exact lattice hulls and shoelace areas at both radii. Lean certifies the radius 7 support inequalities, containment and area sums. The bridge to geometric area is supplied by the written proof. |
+| A386538 | At radius 7 the maximal area with lattice center is 138. Center (1/4, 1/8) admits a lattice polygon of area 139. At radius 12 the corresponding figures are 424 and 425 with center (3/10, 0). | Lean proves the sharp upper bounds for arbitrary upper and lower polygonal chains at every integer center, and verifies attaining polygons and the strictly larger shifted examples at both radii. The illustrated note gives the geometric reduction and the area formula. |
 | A086551 | At n = 17, the least k is 983040 and k−1 = 241 × 4079. | An exhaustive integer check proves minimality. This reproduces David Wasserman’s counterexample recorded in the OEIS in 2005. |
 
 The ten entries in the original numerical archive include A255401 and the four Bessel entries. A386538 and A086551 were recovered separately. Counts should refer to distinct claims, never to the number of witnesses, programs or theorem declarations.
