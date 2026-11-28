@@ -1,20 +1,23 @@
 # Left to Solve proofs and counterexamples
 
-Research by Riccardo Trezzi with OpenAI Codex. This repository records the mathematical statements, the source of each proof, and the evidence for exactly what was checked. It includes six Lean proofs of complete catalogue targets, a complete formal refutation of the prime greedy sum conjecture in A375522, finite results for two further problems, arithmetic certificates, and reproducible computational counterexamples. Independent proof scripts and alternative witnesses can prove an already credited result.
+Research by Riccardo Trezzi with OpenAI Codex. This repository records the mathematical statements, the source of each proof, and the evidence for exactly what was checked. It includes seven Lean proofs of exact catalogue targets, complete formal refutations of the prime greedy sum conjecture in A375522 and the represented value formulation of A229140, finite results for two further problems, arithmetic certificates, and reproducible computational counterexamples. Independent proof scripts and alternative witnesses can prove an already credited result.
 
 **Geometry highlight.** A polygon with integer vertices in a disk of radius 7 has maximum area 138 when the center has integer coordinates. Moving the center to (1/4, 1/8) permits area 139. A second counterexample at radius 12 increases the area from 424 to 425. [Illustrated proof and Lean certificate](Notes/AreaCertificate.md).
 
-## Verified release of 28 November 2026
+## Verified release of 29 November 2026
 
-[GitHub Actions run 46198233158](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46198233158) passed both jobs on [source revision 3415ee2](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/commit/3415ee2d7ebdf983e3644b15d499bef71249be6d). All 37 Lean proof files compiled, including the complete refutation of the prime greedy sum conjecture A375522, the six catalogue targets and both geometric counterexamples in chain form. The [Lean report](Evidence/lean.json) records the SHA256 digest for every proof file, the compiler version and the axiom dependencies of each audited declaration. All 21 [computational checks](Evidence/computations-ci.json) passed.
+[GitHub Actions run 46203302063](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46203302063) passed both jobs on [source revision c662a92](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/commit/c662a92420201c0ef90d1e68304cda5beb06b371). All 39 Lean proof files compiled, including the two additions A386539 and A229140. The [Lean report](Evidence/lean.json) records each input SHA256, the pinned toolchain and the actual transitive axiom reports. All 26 [computational checks](Evidence/computations-ci.json) passed. Every audited declaration uses at most `propext`, `Classical.choice` and `Quot.sound`, with no dependency on `sorryAx`.
 
-The new A375522 formalization strengthens verification of a counterexample already in the archive. The count of distinct settled claims is 17, comprising five proved statements and twelve refuted conjectures, including results with known predecessors. Finite or conditional progress on A069923 and Erdős 366 is recorded separately. [Named results and exact scope](Notes/Results.md).
+The archive now settles 19 distinct catalogue claims or finite statements, comprising five true statements and fourteen false conjectures, including results with known predecessors. The circle and ellipse conjectures are counted separately as related catalogue entries. This is not a count of new discoveries. Finite or conditional progress on A069923 and Erdős 366 is additional. [Named results and exact scope](Notes/Results.md).
+
+A386539 is checked against the exact registry target, which defines area through an executable hull and shoelace algorithm. The general geometric interpretation is explained in the [ellipse note](Notes/A386539.md). A229140 has a complete Lean proof on represented integer values, while the sequence indices are independently reconstructed computationally. The [distinctness note](Notes/A229140.md) identifies that formalization boundary and credits the prior trureturing result. [Additional X drafts](Notes/XUpdates29.md).
 
 
 ## Lean targets
 
 | Catalogue target | What the proof establishes | Existing public record |
 | --- | --- | --- |
+| OEIS A386539 | With semiaxes 4 and 3, the shifted center permits area 30 against centered area 28. The exact catalogue target uses an executable hull and shoelace definition. | [eliayousf's earlier equal axis refutation](https://github.com/lefttosolve2/open-math-agents/pull/45789). [Scope and geometric proof](Notes/A386539.md). |
 | OEIS A255401 | The integer 39,424,660,041 has sixteen divisors. In increasing order, divisor number k has exactly k ones in binary. This refutes the proposed maximum of eight. Infinitude and the largest attainable divisor count remain undecided by the proof. | GitHoobar’s [accepted disproof](https://github.com/lefttosolve2/open-math-agents/pull/39370) uses 2,523,027,247,689. |
 | OEIS A098664 | Mathar’s recurrence holds for every natural n ≥ 3. The proof uses two adjacent-term identities for the even and odd factorial formulas. | [ivillar’s accepted proof](https://github.com/lefttosolve2/open-math-agents/pull/34107). |
 | Erdős 1074, Pillai primes | The first six are 23, 29, 59, 61, 67 and 71. | Shorter proof of [Slayzkami’s result](https://github.com/lefttosolve2/open-math-agents/pull/2). |
@@ -22,12 +25,14 @@ The new A375522 formalization strengthens verification of a counterexample alrea
 | Erdős 359, initial terms of a 1-good sequence | Its first eight terms are 1, 2, 4, 5, 8, 10, 14 and 15. | Shorter proof of [carl2sheriff’s result](https://github.com/lefttosolve2/open-math-agents/pull/48). |
 | 2-increasing triples | For triples with coordinates in {1,2,3,4}, the longest sequence in which every later triple exceeds each earlier one in at least two coordinates has length eight. | Shorter proof based on [Genbox’s result](https://github.com/lefttosolve2/open-math-agents/pull/396). |
 
-The exact target files are in [Lean/Targets](Lean/Targets). Two locally mirrored statement modules preserve upstream’s placeholder declaration. Each exported proof is checked against the type of the statement, and its transitive axiom report is required to use at most `propext`, `Classical.choice` and `Quot.sound`. A dependency on the placeholder fails this test. The personal archive and its CI are independent of acceptance by the Left to Solve registry.
+The exact target files are in [Lean/Targets](Lean/Targets). Three locally mirrored statement modules preserve upstream’s placeholder declaration. Each exported proof is checked against the type of the statement, and its transitive axiom report is required to use at most `propext`, `Classical.choice` and `Quot.sound`. A dependency on the placeholder fails this test. The personal archive and its CI are independent of acceptance by the Left to Solve registry.
 
 ## Counterexamples and their scope
 
 | OEIS entry | Witness and conclusion | Evidence |
 | --- | --- | --- |
+| A386539 | Semiaxes 4 and 3, integer center maximum 28, center (1/2,1/4) permits area 30. | Exact Lean negation of the catalogue statement, two exact computations and an illustrated geometric argument. [Note](Notes/A386539.md). |
+| A229140 | The least first coordinate is 12 for both 628 and 673, between consecutive squares 625 and 676. | Complete Lean refutation in the represented value formulation and three exact sequence reconstructions. Sequence indices are checked computationally. The prior trureturing refutation is credited. [Note](Notes/A229140.md). |
 | A046960, A046961, A046962, A046963 | Four proposed record-index recurrences fail at indices 46, 45, 89 and 83 respectively. The actual indices of the Bessel records are 129725, 26431, 234428 and 26431, against recurrence predictions 26442, 26453, 26442 and 26098. | Two enumerations, plus certified Arb intervals at 128 and 256 bits. The analytic bounds have no Lean proof in this release. |
 | A255401 | Six explicit sixteen-divisor witnesses across three original computations. Multiple witnesses refute the same bound. | The complete Lean target above covers 39,424,660,041. The other original witnesses have exact integer checks. |
 | A260577 | The first 38,711,443 terms include 19,355,721 multiples of three and 19,355,722 other terms. The last term is 93,902,375. | Segmented factorization and an additional linear sieve. |
