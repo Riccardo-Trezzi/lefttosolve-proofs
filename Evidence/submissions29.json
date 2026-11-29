@@ -1,0 +1,52 @@
+{
+  "checked_at_utc": "2026-11-29T00:35:04.295121+00:00",
+  "audit_run": 46206963532,
+  "audit_source": "e6ed09cc4b16bc22f28b5bcb930f829992e9043c",
+  "submissions": [
+    {
+      "target": "oeis-a386539",
+      "pr": 50266,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/50266",
+      "head_sha": "c9948c42bf4695447c9002994b3aa46017023c57",
+      "sha256": "91233d68675dc58079ad179d4deddabf70771d8d946c27cbf9ffaa5ec83b2b9b",
+      "old_length": 874,
+      "new_length": 450,
+      "archive_input_identical": true,
+      "statement_sha256": "61f64cd4ea48c463ef3cdaffb1eb54a8fcd60516dd48fce4ff989fd1f00fa449",
+      "statement_snapshot": "1da41833bfcfb6fa786546f2b7b4223a6d130780",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "requested_credit": "shorter proof"
+    },
+    {
+      "target": "oeis-a255401",
+      "pr": 50365,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/50365",
+      "head_sha": "d6215fde62dbca71f76c706e5bc03dd884f4dfed",
+      "sha256": "4d2da1ee506d0cf92caae396c513cc643ae4004857b129ced2e83d5a68bb44cf",
+      "old_length": 1024,
+      "new_length": 821,
+      "archive_input_identical": true,
+      "statement_sha256": "dca140c1d6dd0d408b960da8f4aac2e9f9b4b617f9ba7bb57ad5984d18ce1184",
+      "statement_snapshot": "1da41833bfcfb6fa786546f2b7b4223a6d130780",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "requested_credit": "shorter proof"
+    }
+  ],
+  "audit_conclusion": "success",
+  "audit_url": "https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46206963532",
+  "status_checked_at_utc": "2026-11-29T00:42:59.361026+00:00"
+}

@@ -1,6 +1,6 @@
 {
-  "run_url": "https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46203302063",
-  "source_commit": "c662a92420201c0ef90d1e68304cda5beb06b371",
+  "run_url": "https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46206963532",
+  "source_commit": "e6ed09cc4b16bc22f28b5bcb930f829992e9043c",
   "status": "completed",
   "conclusion": "success",
   "lean_files": 39,

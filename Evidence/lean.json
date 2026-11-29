@@ -70,16 +70,11 @@
     },
     {
       "file": "Lean/Targets/oeis-a255401.lean",
-      "sha256": "a81385a0cd6b6471dcf5bcb9dfa265ca470e846e361b57ff6494b92b3a997cbf",
+      "sha256": "4d2da1ee506d0cf92caae396c513cc643ae4004857b129ced2e83d5a68bb44cf",
       "returncode": 0,
       "passed": true,
       "axioms": {
         "OMA.disproof": [
-          "Classical.choice",
-          "Quot.sound",
-          "propext"
-        ],
-        "A255401Certificate.witness_property": [
           "Classical.choice",
           "Quot.sound",
           "propext"
@@ -88,24 +83,13 @@
     },
     {
       "file": "Lean/Targets/oeis-a386539.lean",
-      "sha256": "8ce0c5b3e7b61b1e317de11555a2839b4ba26f222404bcea7d3ab79defb0bf32",
+      "sha256": "91233d68675dc58079ad179d4deddabf70771d8d946c27cbf9ffaa5ec83b2b9b",
       "returncode": 0,
       "passed": true,
       "axioms": {
         "OMA.disproof": [
           "Classical.choice",
           "Quot.sound",
-          "propext"
-        ],
-        "EllipseCounterexample.inEllipse": [
-          "Classical.choice",
-          "Quot.sound",
-          "propext"
-        ],
-        "EllipseCounterexample.shiftedArea": [
-          "propext"
-        ],
-        "EllipseCounterexample.centeredArea": [
           "propext"
         ]
       }
