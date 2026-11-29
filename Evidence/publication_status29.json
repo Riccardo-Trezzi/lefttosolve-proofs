@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-11-29T08:26:18.207311+00:00",
+  "requests": [
+    {
+      "number": 50266,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/50266",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T02:15:29Z",
+      "created_at": "2026-11-29T00:29:31Z"
+    },
+    {
+      "number": 50365,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/50365",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T02:17:22Z",
+      "created_at": "2026-11-29T00:32:27Z"
+    },
+    {
+      "number": 52358,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/52358",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T03:03:42Z",
+      "created_at": "2026-11-29T01:24:14Z"
+    },
+    {
+      "number": 52466,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/52466",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T03:05:36Z",
+      "created_at": "2026-11-29T01:28:06Z"
+    },
+    {
+      "number": 52511,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/52511",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T03:06:39Z",
+      "created_at": "2026-11-29T01:29:12Z"
+    },
+    {
+      "number": 52666,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/52666",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T03:09:54Z",
+      "created_at": "2026-11-29T01:34:07Z"
+    },
+    {
+      "number": 52898,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/52898",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T03:15:46Z",
+      "created_at": "2026-11-29T01:41:30Z"
+    },
+    {
+      "number": 53222,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/53222",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "created_at": "2026-11-29T01:51:17Z"
+    },
+    {
+      "number": 53267,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/53267",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T03:27:53Z",
+      "created_at": "2026-11-29T01:52:34Z"
+    }
+  ],
+  "A375522_registry_proof": {
+    "pr": 57757,
+    "author": "xor2k",
+    "merged_at": "2026-11-29T05:10:10Z"
+  }
+}
