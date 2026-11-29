@@ -4,13 +4,17 @@ Research by Riccardo Trezzi with OpenAI Codex. This repository records the mathe
 
 **Geometry highlight.** A polygon with integer vertices in a disk of radius 7 has maximum area 138 when the center has integer coordinates. Moving the center to (1/4, 1/8) permits area 139. A second counterexample at radius 12 increases the area from 424 to 425. [Illustrated proof and Lean certificate](Notes/AreaCertificate.md).
 
+## Research preprints and attribution
+
+[Nine research papers with PDF and readable sources](Papers/README.md) now document every complete claim and the additional partial results, with original credits and verification scope. [Current recognition record](Papers/Recognition.md). Seven shorter proof requests and the A375522 statement have been accepted. A375522 subsequently received an accepted registry proof by xor2k, alongside our earlier deposited complete companion. A203077 statement review remains pending.
+
 ## Verified release of 29 November 2026
 
 [GitHub Actions run 46211895024](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46211895024) passed all 43 Lean proof files and all 26 computational checks on [source revision d39dbfe](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/commit/d39dbfee0d8adb5644ed9fee91d69e3f0bbe0e14). The [Lean report](Evidence/lean.json) records exact input hashes and transitive axioms. Every audited theorem uses at most `propext`, `Classical.choice` and `Quot.sound`, with no dependency on `sorryAx`.
 
 Seven shorter proof requests and two first statement requests are now submitted under Riccardo-Trezzi. The [complete submission and eligibility record](Notes/AllSubmissions29.md) links every request, preserves earlier credits and explains the remaining requirements for every other archive result. Registry acceptance remains separate from this audit.
 
-The archive records 20 distinct complete mathematical claims or finite statements, comprising five true statements and fifteen false conjectures, including results with known predecessors. This is a count of claims, without asserting discovery priority. Partial progress on A069923 and Erdős 366 is additional. The exact registry targets for A386538 and A229140 are now formally proved, and the proposed A375522 and A203077 targets have complete companion disproofs awaiting statement review. A203077 adds the formally verified counterexample a(11917) = 11925 to the proposed displacement bound of six; its asymptotic question remains outside the result.
+The archive records 20 distinct complete mathematical claims or finite statements, comprising five true statements and fifteen false conjectures, including results with known predecessors. This is a count of claims, without asserting discovery priority. Partial progress on A069923 and Erdős 366 is additional. The exact registry targets for A386538 and A229140 are now formally proved, and A375522 and A203077 have complete companion disproofs, with the current registry status recorded above. A203077 adds the formally verified counterexample a(11917) = 11925 to the proposed displacement bound of six; its asymptotic question remains outside the result.
 
 ## Lean targets
 

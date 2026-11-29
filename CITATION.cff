@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the individual research note when using a particular result; the collection citation is provided below."
+title: "Mathematical proofs, counterexamples and reproducible research notes"
+authors:
+  - family-names: "Trezzi"
+    given-names: "Riccardo"
+version: "2026.11.29.1"
+date-released: "2026-11-29"
+url: "https://github.com/Riccardo-Trezzi/lefttosolve-proofs"
+repository-code: "https://github.com/Riccardo-Trezzi/lefttosolve-proofs"
+abstract: "Nine research notes covering twenty mathematical assertions, with exact attribution and verification scope. Developed with OpenAI Codex assistance. Original problem authors and earlier solvers are credited in Sources.md."

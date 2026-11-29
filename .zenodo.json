@@ -1,0 +1,21 @@
+{
+  "title": "Mathematical proofs, counterexamples and reproducible research notes",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "creators": [
+    {
+      "name": "Trezzi, Riccardo"
+    }
+  ],
+  "description": "Nine research preprints with precise verification scope and prior-work attribution. Prepared with OpenAI Codex assistance. Historical discovery priority remains unestablished for the potentially original counterexamples. See Papers/README.md and Papers/Recognition.md.",
+  "version": "2026.11.29.1",
+  "publication_date": "2026-11-29",
+  "license": "cc-by-sa-4.0",
+  "keywords": [
+    "mathematics",
+    "Lean",
+    "OEIS",
+    "counterexamples",
+    "formal verification"
+  ]
+}
