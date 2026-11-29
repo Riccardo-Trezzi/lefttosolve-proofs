@@ -9,6 +9,7 @@ Using predecessor counts as symbolic indices removes the enumeration
 of all sums of two squares below the witness.
 -/
 
+section
 open OMA.S_oeis_a229140 Classical
 
 noncomputable def index (m : ℕ) : ℕ := Nat.count IsSumTwoSq m + 1
@@ -69,3 +70,5 @@ theorem OMA.disproof : ¬ (type_of% @OMA.S_oeis_a229140.main) := by
     (index_lt ⟨0,25,by decide⟩ (by decide))
     (index_lt ⟨12,22,by decide⟩ (by decide))
     (index_lt ⟨12,23,by decide⟩ (by decide)) (h628.trans h673.symm)
+
+end
