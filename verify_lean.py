@@ -15,6 +15,9 @@ FORMAL_REV = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
 MATHLIB_REV = "0df444a360eaa60ab8c11dca51a86af692955474"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 TARGETS = {
+    "oeis-a375522": ("disproof", "OMA.S_oeis_a375522.main"),
+    "oeis-a229140": ("disproof", "OMA.S_oeis_a229140.main"),
+    "oeis-a386538": ("disproof", "OMA.S_oeis_a386538.main"),
     "oeis-a386539": ("disproof", "OMA.S_oeis_a386539.main"),
     "oeis-a255401": ("disproof", "OMA.S_oeis_a255401.main"),
     "oeis-a098664": ("solution", "OMA.S_oeis_a098664.main"),
