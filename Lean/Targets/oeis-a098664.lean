@@ -32,12 +32,13 @@ theorem OMA.solution : type_of% @OMA.S_oeis_a098664.main := by
   let k := (n-3)/2
   have h : n=2*k+3 ∨ n=2*k+4 := by dsimp [k]; omega
   rcases h with h | h
-  · rw [h, show 2*k+3=2*(k+1)+1 by ring,
+  all_goals first
+  | rw [h, show 2*k+3=2*(k+1)+1 by ring,
       show 2*(k+1)+1-1=2*(k+1) by omega,
       show 2*(k+1)+1-2=2*k+1 by omega,
       show 2*(k+1)+1-3=2*k by omega,
       odd_value, even_value, odd_value, even_value]
-  · rw [h, show 2*k+4=2*(k+2) by ring,
+  | rw [h, show 2*k+4=2*(k+2) by ring,
       show 2*(k+2)-1=2*(k+1)+1 by omega,
       show 2*(k+2)-2=2*(k+1) by omega,
       show 2*(k+2)-3=2*k+1 by omega,

@@ -23,7 +23,7 @@ lemma step (A : ℕ → ℕ) (hA : ∀ j, IsLeast
     fun a b hb => Finset.sum_congr rfl fun i hi => h i ((Finset.mem_Icc.1 hi).2.trans hb)
   refine (hA j).unique ⟨⟨h j le_rfl ▸ h1, fun a b s => ?_⟩, fun m ⟨hm, s⟩ => not_lt.1 fun l => ?_⟩
   · rcases le_or_gt a b with hab | hab
-    · have hb : b ≤ j := by simpa using s (Finset.mem_Icc.2 ⟨hab, le_rfl⟩)
+    · have hb := s (Finset.mem_Icc.2 ⟨hab, le_rfl⟩)
       rw [k a b hb]; exact h2 a (by omega) b hb hab
     · simp [Finset.Icc_eq_empty_of_lt hab]; omega
   · obtain ⟨a, -, b, hb, -, e⟩ := h3 m l (h j le_rfl ▸ hm)
@@ -35,7 +35,7 @@ open OMA359 in
 theorem OMA.solution : type_of% @Erdos359.erdos_359.variants.isGoodFor_1_low_values := by
   rintro A ⟨h0, -, hL⟩
   have e : ∀ j ≤ 7, A j = B j := fun j =>
-    Nat.case_strong_induction_on j (fun _ => h0)
+    Nat.case_strong_induction_on (p := fun j => j ≤ 7 → A j = B j) j (fun _ => h0)
       (fun j ih hj => step A hL j (by omega) (fun i hi => ih i hi (by omega)))
   rw [Set.image_congr (s := Set.Iic 7) (fun i hi => e i hi), show Set.Iic 7 = {0, 1, 2, 3, 4, 5, 6, 7} by ext; simp; omega]
   simp [Set.image_insert_eq, B]
