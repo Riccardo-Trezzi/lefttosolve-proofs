@@ -67,7 +67,7 @@ def main():
                 typ = "type_of% @_root_." + decl
                 if direction == "disproof":
                     typ = "¬ (" + typ + ")"
-                extra += f"\nexample : {typ} := @_root_.{required}\n#print axioms {required}\n"
+                extra += f"\nexample : {typ} := @_root_.{required}\nset_option pp.fullNames true in\n#print axioms {required}\n"
             elif source.parent.name == "Full" and source.stem == "A375522":
                 required = "A375522.disproof"
                 extra += "\nexample : ¬ _root_.A375522.conjecture := @_root_.A375522.disproof\n"
