@@ -1,0 +1,159 @@
+{
+  "checked_at": "2026-11-29T01:53:59.153294+00:00",
+  "rows": [
+    {
+      "id": "A386539",
+      "name": "Huber ellipse conjecture",
+      "result": "False",
+      "evidence": "Exact registry target verified in Lean",
+      "status": "[PR 50266](https://github.com/lefttosolve2/open-math-agents/pull/50266) submitted, acceptance pending"
+    },
+    {
+      "id": "A255401",
+      "name": "Krizek divisor bound",
+      "result": "False",
+      "evidence": "Exact registry target verified in Lean",
+      "status": "[PR 50365](https://github.com/lefttosolve2/open-math-agents/pull/50365) submitted, acceptance pending"
+    },
+    {
+      "id": "A386538",
+      "name": "Huber circle conjecture",
+      "result": "False",
+      "evidence": "Exact registry target verified in Lean",
+      "status": "[PR 52358](https://github.com/lefttosolve2/open-math-agents/pull/52358) submitted, acceptance pending"
+    },
+    {
+      "id": "Erdos1074 PillaiPrimes_init",
+      "name": "First six Pillai primes",
+      "result": "True",
+      "evidence": "Exact registry target verified in Lean",
+      "status": "[PR 52466](https://github.com/lefttosolve2/open-math-agents/pull/52466) submitted, acceptance pending"
+    },
+    {
+      "id": "A098664",
+      "name": "Mathar recurrence",
+      "result": "True",
+      "evidence": "Exact registry target verified in Lean",
+      "status": "[PR 52666](https://github.com/lefttosolve2/open-math-agents/pull/52666) submitted, acceptance pending"
+    },
+    {
+      "id": "A229140",
+      "name": "Stephan distinctness conjecture",
+      "result": "False",
+      "evidence": "Exact registry target verified in Lean",
+      "status": "[PR 52898](https://github.com/lefttosolve2/open-math-agents/pull/52898) submitted, acceptance pending"
+    },
+    {
+      "id": "Erdos359 initial values",
+      "name": "First eight terms of a 1 good sequence",
+      "result": "True",
+      "evidence": "Exact registry target verified in Lean",
+      "status": "[PR 53267](https://github.com/lefttosolve2/open-math-agents/pull/53267) submitted, acceptance pending"
+    },
+    {
+      "id": "A375522",
+      "name": "Sigrist and Sloane prime greedy conjecture",
+      "result": "False",
+      "evidence": "Complete proposed statement and companion disproof verified",
+      "status": "[PR 52511](https://github.com/lefttosolve2/open-math-agents/pull/52511) submitted, acceptance pending; human statement review precedes the separate proof submission"
+    },
+    {
+      "id": "Erdos1074 EHSNumbers_init",
+      "name": "First seven EHS numbers",
+      "result": "True",
+      "evidence": "Complete Lean target verified",
+      "status": "Existing archive proof is longer than the accepted proof and the better pending PR 48418"
+    },
+    {
+      "id": "Gowers and Long n = 4",
+      "name": "Maximum length of a 2 increasing sequence of triples",
+      "result": "True",
+      "evidence": "Complete Lean target verified",
+      "status": "Existing archive proof is longer than the currently accepted 1253 character proof"
+    },
+    {
+      "id": "A086551 conjecture 2",
+      "name": "Murthy primality conjecture",
+      "result": "False",
+      "evidence": "Exact computational minimality check at n = 17",
+      "status": "David Wasserman recorded this witness in 2005, and the registry already has a shorter disproof"
+    },
+    {
+      "id": "A263427 k = 8",
+      "name": "Sun distinctness conjecture",
+      "result": "False",
+      "evidence": "Exact prime counts and integer equalities verified",
+      "status": "A full Lean bridge to the indexed prime definition is still required"
+    },
+    {
+      "id": "A260577",
+      "name": "Shevelev divisibility majority conjecture",
+      "result": "False",
+      "evidence": "Two exact factorization and counting computations",
+      "status": "The full sequence prefix and counting argument have no Lean proof in this archive"
+    },
+    {
+      "id": "A322859 permuted coefficients",
+      "name": "Farrokhi irreducibility under coefficient permutations",
+      "result": "False",
+      "evidence": "Exact polynomial certificate and Lean evaluation",
+      "status": "The current registry statement omits the permutation assertion, so this proof does not refute its target"
+    },
+    {
+      "id": "A373650",
+      "name": "Jones residue conjecture",
+      "result": "False",
+      "evidence": "Group classification argument and Lean residue equality",
+      "status": "The group classification and sequence membership need a complete Lean bridge"
+    },
+    {
+      "id": "A046960",
+      "name": "Wu Bessel record recurrence",
+      "result": "False",
+      "evidence": "Certified Arb intervals and independent enumerations",
+      "status": "No Lean formalization of the analytic Bessel record bounds"
+    },
+    {
+      "id": "A046961",
+      "name": "Wu Bessel record recurrence",
+      "result": "False",
+      "evidence": "Certified Arb intervals and independent enumerations",
+      "status": "No Lean formalization of the analytic Bessel record bounds"
+    },
+    {
+      "id": "A046962",
+      "name": "Wu Bessel record recurrence",
+      "result": "False",
+      "evidence": "Certified Arb intervals and independent enumerations",
+      "status": "No Lean formalization of the analytic Bessel record bounds"
+    },
+    {
+      "id": "A046963",
+      "name": "Wu Bessel record recurrence",
+      "result": "False",
+      "evidence": "Certified Arb intervals and independent enumerations",
+      "status": "No Lean formalization of the analytic Bessel record bounds"
+    },
+    {
+      "id": "A069923",
+      "name": "Primes in the indicated short intervals",
+      "result": "50 additional finite cases",
+      "evidence": "Lean verifies n from 251 through 300",
+      "status": "The open registry step is universal for n greater than 250, which these finite certificates do not prove"
+    },
+    {
+      "id": "Erdos366",
+      "name": "Consecutive 3 full integers",
+      "result": "Partial obstructions only",
+      "evidence": "Lean verifies specific construction obstructions",
+      "status": "The open registry steps require existential constructions or other implications not established by these lemmas"
+    },
+    {
+      "id": "A203077",
+      "name": "OEIS A203077 uniform displacement bound of six",
+      "result": "False",
+      "evidence": "Complete proposed statement and companion disproof verified",
+      "status": "[PR 53222](https://github.com/lefttosolve2/open-math-agents/pull/53222) submitted, acceptance pending; human statement review precedes the separate proof submission"
+    }
+  ]
+}

@@ -31,7 +31,7 @@
     },
     {
       "file": "Lean/Targets/Erdos1074.erdos_1074.variants.PillaiPrimes_init.lean",
-      "sha256": "104c9ab7a45b69cf12cc0da7693154c76582ea6c4d285d6d3da105baa309abdb",
+      "sha256": "f6ca7040e856e572742e8c570e55b423e295a90704fd6f903c6caf6e23ebc5ee",
       "returncode": 0,
       "passed": true,
       "axioms": {
@@ -44,7 +44,7 @@
     },
     {
       "file": "Lean/Targets/Erdos359.erdos_359.variants.isGoodFor_1_low_values.lean",
-      "sha256": "0e21756d2b25194ed1e443a1ef0c0ae7b4c3f0fc136b69d6e40de5b14aef4efe",
+      "sha256": "a530c3849d6a62a859457455e13b990e1e0c3f28b79601b6dbbf4a4d3b293faa",
       "returncode": 0,
       "passed": true,
       "axioms": {
@@ -57,11 +57,24 @@
     },
     {
       "file": "Lean/Targets/oeis-a098664.lean",
-      "sha256": "dad1be62e2d5898a353fe262a15ae024cb326d948ed84ce72599efa3051440ec",
+      "sha256": "a3011448e94bbf195024eeb889948e6687474974efd6ffd5206a307e81cbce6a",
       "returncode": 0,
       "passed": true,
       "axioms": {
         "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Targets/oeis-a229140.lean",
+      "sha256": "151c6188d4121f0f68c56ac69fbb71cbac05df977c8d608897d152462d3b3ee6",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.disproof": [
           "Classical.choice",
           "Quot.sound",
           "propext"
@@ -82,12 +95,61 @@
       }
     },
     {
+      "file": "Lean/Targets/oeis-a375522.lean",
+      "sha256": "a2f988cd36235b420129fcd7132749edf348858d139c2056a57c5de67e32c4ad",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.disproof": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Targets/oeis-a386538.lean",
+      "sha256": "cd4227ff966e3779ae893cd2877b895cfef430e8c01e0542761d64050d871541",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "OMA.disproof": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
       "file": "Lean/Targets/oeis-a386539.lean",
       "sha256": "91233d68675dc58079ad179d4deddabf70771d8d946c27cbf9ffaa5ec83b2b9b",
       "returncode": 0,
       "passed": true,
       "axioms": {
         "OMA.disproof": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "Lean/Full/A203077.lean",
+      "sha256": "c60be47b4caa61a1b08f202c0dc22ee24b5488edacac731cceb314b420ea153c",
+      "returncode": 0,
+      "passed": true,
+      "axioms": {
+        "A203077Cert.disproof": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A203077Cert.term_11917": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A203077Cert.first_violation": [
           "Classical.choice",
           "Quot.sound",
           "propext"
