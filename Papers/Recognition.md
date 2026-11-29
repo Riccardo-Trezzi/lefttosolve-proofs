@@ -19,3 +19,11 @@ A263427, A260577, A322859, A373650 and the four Bessel entries have the verifica
 ## External actions
 
 OEIS comments for all ten potentially original counterexamples are prepared in OEISContributions.md. Preparation does not mean they have been submitted or accepted. The Zenodo metadata file is prepared for the publication bundle; no DOI should be advertised until a deposit is actually published. All papers await an independent mathematical review, including review of the formal to informal correspondence and earlier literature.
+
+## Submitted requests and versioned publication
+
+The collection was published in [release v2026.11.29.1](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/releases/tag/v2026.11.29.1) on 29 November 2026, with nine individual papers, a combined 22 page PDF, an archive and citation metadata. All 28 uploaded files were compared byte for byte with the remote publication revision bcdc78ea7a93cdf3f6e2069f153dbb53264a0048, with no differences.
+
+The A375522 editorial note was submitted to Left to Solve in [PR 75411](https://github.com/lefttosolve2/open-math-agents/pull/75411), comprising one new file. A broader request for review and accurate contributor attribution was submitted in [issue 75453](https://github.com/lefttosolve2/open-math-agents/issues/75453). Both were open when recorded. Submission does not imply acceptance.
+
+OEIS and Zenodo require authentication in the current browser session. The ten OEIS corrections are prepared but have not been sent. The Zenodo deposit has not been published and no DOI has been assigned.
