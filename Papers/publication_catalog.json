@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "A203077",
+    "title": "A displacement counterexample for the greedy sequence A203077",
+    "scope": "Complete Lean proof; historical priority unestablished"
+  },
+  {
+    "slug": "A375522",
+    "title": "An additional exception in a prime greedy reciprocal sum",
+    "scope": "Complete Lean proof of prime version; historical priority unestablished"
+  },
+  {
+    "slug": "A263427",
+    "title": "A collision in the prime indexed ratios of A263427",
+    "scope": "Exact computational proof; partial Lean verification"
+  },
+  {
+    "slug": "A260577",
+    "title": "A finite majority counterexample for the divisor sequence A260577",
+    "scope": "Exact computational proof; no complete Lean proof"
+  },
+  {
+    "slug": "A322859",
+    "title": "A reducible permutation of the first twelve coefficients of A322859",
+    "scope": "Exact polynomial and enumeration proof; partial Lean verification"
+  },
+  {
+    "slug": "A373650",
+    "title": "A counterexample to the universal prime residue assertion in A373650",
+    "scope": "Ordinary group theoretic proof; partial Lean verification"
+  },
+  {
+    "slug": "BesselRecords",
+    "title": "Four failures of proposed Bessel record index recurrences",
+    "scope": "Certified interval proofs of four claims; no Lean analytic proof"
+  },
+  {
+    "slug": "FormalProofImprovements",
+    "title": "Seven shorter formal proofs with preserved original attribution",
+    "scope": "Seven accepted simplifications of existing results"
+  },
+  {
+    "slug": "KnownResultsAndPartialProgress",
+    "title": "Reproduced finite results and the scope of additional formal certificates",
+    "scope": "Three reproduced results and two groups of partial progress"
+  }
+]
