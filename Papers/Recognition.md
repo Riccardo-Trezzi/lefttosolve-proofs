@@ -8,9 +8,15 @@ Seven proof simplification requests by Riccardo-Trezzi were merged, comprising A
 
 The A375522 statement was accepted in [PR 52511](https://github.com/lefttosolve2/open-math-agents/pull/52511). The archive's complete companion proof was publicly linked in that proposal and passed [run 46211895024](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46211895024) at source d39dbfee0d8adb5644ed9fee91d69e3f0bbe0e14. A later proof by xor2k was accepted in [PR 57757](https://github.com/lefttosolve2/open-math-agents/pull/57757), merged at 05:10:10 UTC on 29 November 2026. Recognition of the prior deposited companion proof should be reviewed alongside the registry's first accepted proof credit. This record makes no allegation about how the later proof was developed and no claim of universal historical priority.
 
-## Pending contribution
+## A203077 status addendum of 3 December 2026
 
-The A203077 statement in [PR 53222](https://github.com/lefttosolve2/open-math-agents/pull/53222) remained open at the status check for this release. Its companion proves the first displacement failure and existence of the full sequence. The registry requires statement review before the separate proof stage.
+Riccardo Trezzi's statement was accepted in [PR 52573](https://github.com/lefttosolve2/open-math-agents/pull/52573) on 29 November 2026 at 03.07.44 UTC, and the registered statement credits Riccardo Trezzi with OpenAI Codex. The first accepted registry proof is npnelson's [PR 58254](https://github.com/lefttosolve2/open-math-agents/pull/58254), merged at 05.21.29 UTC. [PR 53222](https://github.com/lefttosolve2/open-math-agents/pull/53222) is superseded as a proposal for a new statement by the accepted PR 52573.
+
+The complete companion certificate and exact registry proof were publicly linked in [comment 7248887245](https://github.com/lefttosolve2/open-math-agents/pull/52573#issuecomment-7248887245) at 01.35.47 UTC. That comment records the registry proof's SHA256 as `41b5c0f78ae56daf3e4fcab6dc85eee174547f22e87fb57c970953c6823c74bd`. The [historical Lean job](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/actions/runs/46211895024/job/141187237662) records PASS for the standalone A203077 certificate at 01.41.04 UTC, and the complete run finished successfully at 01.43.46 UTC. The standalone certificate proves the first displacement failure and existence of the full sequence, and its source is identical to the copy in [release v2026.11.29.1](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/releases/tag/v2026.11.29.1), published at 08.36.13 UTC.
+
+The existing [review and attribution request in issue 75453](https://github.com/lefttosolve2/open-math-agents/issues/75453) is the place to ask that the earlier publicly linked certificate be recorded alongside npnelson's first accepted registry proof. The chronology supports that specific distinction within the compared GitHub record. Historical discovery priority requires a separate literature review.
+
+This addendum updates the working documentation on 3 December 2026. The versioned release remains the record of the 29 November publication, and the verification timestamps above refer to that historical run.
 
 ## Other counterexamples
 
