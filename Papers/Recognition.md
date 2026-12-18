@@ -33,3 +33,17 @@ The collection was published in [release v2026.11.29.1](https://github.com/Ricca
 The A375522 editorial note was submitted to Left to Solve in [PR 75411](https://github.com/lefttosolve2/open-math-agents/pull/75411), comprising one new file. A broader request for review and accurate contributor attribution was submitted in [issue 75453](https://github.com/lefttosolve2/open-math-agents/issues/75453). Both were open when recorded. Submission does not imply acceptance.
 
 OEIS and Zenodo require authentication in the current browser session. The ten OEIS corrections are prepared but have not been sent. The Zenodo deposit has not been published and no DOI has been assigned.
+
+
+## Bessel record recurrences: review addendum of 18 December 2026
+
+The [tagged Bessel paper](https://github.com/Riccardo-Trezzi/lefttosolve-proofs/blob/v2026.11.29.1/Papers/BesselRecords.md) was published on 29 November 2026 at 08:36:13 UTC and cited in [issue 75453](https://github.com/lefttosolve2/open-math-agents/issues/75453) at 08:38 UTC. It gives Arb interval certificates for the failures of the four proposed recurrences. The indices below use offset 0.
+
+| OEIS entry | First failure | Forced value | Actual value | Independent review | Later Lean submission |
+| --- | ---: | ---: | ---: | --- | --- |
+| A046960 | 46 | 26442 | 129725 | [Cameron Lyons](https://github.com/lefttosolve2/open-math-agents/issues/184339#issuecomment-7680168352) | [PR 113214](https://github.com/lefttosolve2/open-math-agents/pull/113214) |
+| A046961 | 45 | 26453 | 26431 | [jswiergo](https://github.com/lefttosolve2/open-math-agents/issues/259436) | [PR 166912](https://github.com/lefttosolve2/open-math-agents/pull/166912) |
+| A046962 | 89 | 26442 | 234428 | [Cameron Lyons](https://github.com/lefttosolve2/open-math-agents/issues/183843#issuecomment-7681569515) | [PR 89972](https://github.com/lefttosolve2/open-math-agents/pull/89972) |
+| A046963 | 83 | 26098 | 26431 | [jswiergo](https://github.com/lefttosolve2/open-math-agents/issues/259437) | [Receipt 19322](https://lefttosolve.com/r/19322#proofs/oeis-a046963.lean) |
+
+These reviews update the earlier note that independent review was pending. They corroborate the numerical witnesses and document public computational refutations before these four Lean submissions. As of 18 December, the review issues remain open. Andyi955 retains credit for the accepted Lean proofs. The dated comparison does not establish universal historical priority or imply a change to the registry’s attribution.
